@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Password Generator!</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 style="color: #66ff66;">Welcome To Password Generator!
+        </h1>
+        <div>
+            <div class="sub-div-label">
+                <label for="checkbox">Generator Strong Password</label><input type="checkbox" id="Strp" class="ui-checkbox"><br>
+                <label for="checkbox">Generator Weak Password</label><input type="checkbox" id="Weakp" class="ui-checkbox"><br>
+                <label for="checkbox">Generator Common Password</label><input type="checkbox" id="Commp" class="ui-checkbox"><br>
+            </div>
+            <button  class="button" onclick="subform()"> <span>Submit</span></button>
+            <button  class="button" onclick="resetForm()"><span>Reset</span></button>
+        </div>
+        <div class="msg">
+            <p id="gStrongPass"></p>
+            <p id="gWeakPass"></p>
+            <p id="gCommonPass"></p>
+        </div>
+
+    </div>
+    <script src="/main.js"></script>
+</body>
+
+</html>
